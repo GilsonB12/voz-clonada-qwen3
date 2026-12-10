@@ -1,0 +1,14 @@
+[
+  {
+    "id": "abertura",
+    "legenda": "Hoje eu vou mostrar como organizei meu projeto.",
+    "fala": "Hoje eu vou mostrar como organizei meu projeto.",
+    "sementes": [1234, 42]
+  },
+  {
+    "id": "exemplo",
+    "legenda": "A IA fez um desenho em 3D.",
+    "fala": "A i-á fez um desenho em três dê.",
+    "sementes": [1234, 42]
+  }
+]

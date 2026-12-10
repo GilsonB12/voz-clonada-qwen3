@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/docs/
+!/docs/*.md
+!/scripts/
+!/scripts/*.py
+!/scripts/exemplo_roteiro.json
